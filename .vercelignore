@@ -1,0 +1,9 @@
+.git
+.gitignore
+.htaccess
+_headers
+_redirects
+netlify.toml
+MatchMyJobs
+data-stack-brief.md
+portfolio-enrichment-handoff.xlsx
